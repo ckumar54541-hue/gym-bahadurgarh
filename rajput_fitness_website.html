@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAJPUT FITNESS | Gym & Fitness Centre in Bahadurgarh</title>
+    <meta name="description" content="Join RAJPUT FITNESS in Chhotu Ram Nagar, Bahadurgarh. Train for strength, weight loss, muscle building, cardio, and overall fitness.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat (Display) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#FF1E27',
+                            darkred: '#CC000A',
+                            gold: '#FFB800',
+                            dark: '#0A0A0C',
+                            card: '#141418',
+                            border: '#26262E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities & Polish */
+        body {
+            background-color: #0A0A0C;
+            color: #E2E8F0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-display {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Glassmorphism Effect */
+        .glass-panel {
+            background: rgba(20, 20, 24, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-header {
+            background: rgba(10, 10, 12, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Red Accent Glows */
+        .glow-red {
+            box-shadow: 0 0 25px rgba(255, 30, 39, 0.35);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #FFFFFF 0%, #94A3B8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-red {
+            background: linear-gradient(135deg, #FF4D4D 0%, #FF1E27 50%, #B30006 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #26262E;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FF1E27;
+        }
+
+        /* Smooth reveal animation classes */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-item.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 glass-header" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-brand-red flex items-center justify-center text-white font-display font-black text-xl shadow-lg group-hover:scale-105 transition-transform duration-300">
+                        <i class="fa-solid font-black fa-dumbbell text-lg"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-black text-xl tracking-wider text-white group-hover:text-brand-red transition-colors">RAJPUT <span class="text-brand-red">FITNESS</span></span>
+                        <span class="text-[10px] tracking-widest text-gray-400 font-semibold uppercase -mt-1">Bahadurgarh</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="#home" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Home</a>
+                    <a href="#about" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">About Us</a>
+                    <a href="#training" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Training</a>
+                    <a href="#facilities" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Why Us</a>
+                    <a href="#gallery" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Gallery</a>
+                    <a href="#membership" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Membership</a>
+                    <a href="#contact" class="px-3 py-2 text-sm font-medium text-gray-300 hover:text-white hover:bg-white/5 rounded-md transition-all">Contact</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button onclick="openModal('JOIN NOW')" class="relative inline-flex items-center justify-center px-6 py-2.5 font-display font-bold text-sm tracking-wider uppercase text-white bg-brand-red rounded-lg overflow-hidden group shadow-lg shadow-brand-red/20 hover:shadow-brand-red/40 transition-all duration-300 hover:-translate-y-0.5">
+                        <span class="relative z-10 flex items-center gap-2">JOIN NOW <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i></span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-red-600 to-red-800 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobileMenuBtn" type="button" class="text-gray-300 hover:text-white p-2 rounded-lg focus:outline-none" aria-label="Toggle Navigation">
+                        <i class="fa-solid fa-bars text-2xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobileMenu" class="hidden md:hidden glass-panel border-b border-white/10 px-4 pt-2 pb-6 space-y-2">
+            <a href="#home" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Home</a>
+            <a href="#about" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">About Us</a>
+            <a href="#training" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Training</a>
+            <a href="#facilities" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Why Us</a>
+            <a href="#gallery" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Gallery</a>
+            <a href="#membership" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Membership</a>
+            <a href="#contact" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-red/10 hover:text-brand-red">Contact</a>
+            
+            <div class="pt-2">
+                <button onclick="openModal('JOIN NOW'); closeMobileMenu();" class="w-full py-3 bg-brand-red text-white font-display font-bold text-center rounded-lg shadow-lg hover:bg-red-700 transition-colors uppercase tracking-wider">
+                    JOIN NOW
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+        <!-- Hero Background Image & Gradient Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop" 
+                 alt="Rajput Fitness Gym" 
+                 class="w-full h-full object-cover object-center transform scale-105 animate-pulse" 
+                 style="animation-duration: 10s;"
+                 onerror="this.src='https://placehold.co/1920x1080/141418/FFFFFF?text=RAJPUT+FITNESS'">
+            <div class="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/50"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12">
+            <div class="max-w-3xl">
+                <!-- Location Pill -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel border-white/10 text-xs font-semibold text-brand-gold uppercase tracking-widest mb-6 shadow-xl">
+                    <span class="w-2 h-2 rounded-full bg-brand-red animate-ping"></span>
+                    Bahadurgarh's Premier Gym Centre
+                </div>
+
+                <!-- Main Heading -->
+                <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-none uppercase mb-6">
+                    BUILD YOUR BODY. <br/>
+                    <span class="text-gradient-red">BUILD YOUR CONFIDENCE.</span>
+                </h1>
+
+                <!-- Subheading -->
+                <p class="text-lg sm:text-xl text-gray-300 font-normal leading-relaxed mb-8 max-w-2xl">
+                    Train harder, get stronger, and achieve your ultimate fitness goals at <span class="text-white font-semibold">RAJPUT FITNESS</span>. High-end equipment, expert guidance, and an unbeatable community atmosphere.
+                </p>
+
+                <!-- Hero CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 sm:items-center">
+                    <button onclick="openModal('JOIN NOW')" class="px-8 py-4 bg-brand-red hover:bg-brand-darkred text-white font-display font-extrabold text-base tracking-wider uppercase rounded-xl shadow-xl shadow-brand-red/30 transition-all duration-300 hover:scale-105 flex items-center justify-center gap-3 group">
+                        JOIN NOW
+                        <i class="fa-solid fa-fire text-lg transition-transform group-hover:rotate-12"></i>
+                    </button>
+                    
+                    <a href="https://maps.google.com/?cid=11877788327624973048" target="_blank" class="px-8 py-4 glass-panel hover:bg-white/10 text-white font-display font-extrabold text-base tracking-wider uppercase rounded-xl border border-white/20 transition-all duration-300 flex items-center justify-center gap-3 hover:scale-105">
+                        <i class="fa-solid fa-location-dot text-brand-red text-lg"></i>
+                        GET DIRECTIONS
+                    </a>
+                </div>
+
+                <!-- Key Highlights Strip -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-16 pt-8 border-t border-white/10">
+                    <div>
+                        <div class="font-display font-black text-3xl sm:text-4xl text-white">4.9<span class="text-brand-red">★</span></div>
+                        <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Top Rated Gym</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-black text-3xl sm:text-4xl text-white">100<span class="text-brand-red">%</span></div>
+                        <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Results Focused</div>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <div class="font-display font-black text-3xl sm:text-4xl text-white">PRO<span class="text-brand-red">+</span></div>
+                        <div class="text-xs text-gray-400 uppercase tracking-wider mt-1">Heavy Duty Machines</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="py-24 bg-brand-dark relative overflow-hidden">
+        <!-- Subtle Glow background -->
+        <div class="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-brand-red/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-red font-display font-bold text-sm uppercase tracking-widest block mb-2">ABOUT RAJPUT FITNESS</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    MORE THAN A GYM. <br/>
+                    <span class="text-gradient-red">A FITNESS COMMUNITY.</span>
+                </h2>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Content Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+                
+                <!-- Left Image Composition -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Gym Training" 
+                             class="w-full h-[450px] object-cover hover:scale-105 transition-transform duration-500"
+                             onerror="this.src='https://placehold.co/600x800/141418/FFFFFF?text=Rajput+Fitness+Interior'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 p-4 glass-panel rounded-xl border border-white/10">
+                            <p class="font-display font-bold text-white text-lg">Chhotu Ram Nagar, Bahadurgarh</p>
+                            <p class="text-xs text-gray-300">Your local powerhouse for transformations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Description & Narrative -->
+                <div class="lg:col-span-7 space-y-6">
+                    <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                        Transforming Fitness Journeys in Bahadurgarh
+                    </h3>
+                    
+                    <p class="text-gray-300 leading-relaxed text-base sm:text-lg">
+                        At <strong class="text-white">RAJPUT FITNESS</strong>, we believe fitness is not just about looking strong — it's about becoming the best version of yourself. We provide a space where hard work meets cutting-edge equipment and relentless motivation.
+                    </p>
+                    
+                    <p class="text-gray-400 leading-relaxed text-base">
+                        Whether your goal is weight loss, muscle building, strength training, or improving overall fitness, our gym provides the right environment to stay motivated and work consistently towards your goals.
+                    </p>
+
+                    <!-- Quick Quote Box -->
+                    <div class="p-5 rounded-xl border-l-4 border-brand-red bg-brand-card/60 glass-panel">
+                        <p class="text-white italic font-medium">
+                            "Consistency is where magic happens. We build environment, you supply the effort."
+                        </p>
+                        <span class="block text-xs text-brand-gold font-bold uppercase mt-2">— Rajput Fitness Team</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Highlight Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-dumbbell"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Modern Gym Equipment</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">Loaded with heavy-duty machines, free weights, power racks, and precision accessories for every muscle group.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-weight-hanging"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Strength Training</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">Dedicated zones engineered for powerlifting, bodybuilding, and progressive overload workouts.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Cardio Training</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">High-performance treadmills, ellipticals, and conditioning tools to maximize cardiovascular endurance.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-user-ninja"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Personal Guidance</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">Hands-on fitness guidance to ensure proper posture, technique, and optimal progress tracking.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Supportive Environment</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">A respectful, energetic community of like-minded individuals cheering on every personal record.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/5 hover:border-brand-red/50 transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl mb-4 group-hover:bg-brand-red group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-ranking-star"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-white mb-2">Beginners & Advanced</h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">Tailored environments welcoming first-timers stepping into the gym as well as seasoned athletes.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRAINING PROGRAMS SECTION -->
+    <section id="training" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-red font-display font-bold text-sm uppercase tracking-widest block mb-2">OUR PROGRAMS</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    TRAIN FOR YOUR <span class="text-brand-red">GOALS</span>
+                </h2>
+                <p class="text-gray-400 mt-3 text-base">Select your target outcome and let our structured programs take you there.</p>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Program Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Program 1 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 hover:border-brand-red/60 transition-all duration-300 group flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">💪</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Muscle Building</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Build strength, size, and confidence with effective hypertrophic training routines and progressive resistance protocols.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Hypertrophy splits</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Heavy compound lifts</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Muscle Building')" class="w-full py-3 rounded-xl border border-brand-red/50 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 hover:border-brand-red/60 transition-all duration-300 group flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">🔥</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Weight Loss</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Burn calories and improve your overall fitness with high-energy focused workouts that target fat burn while keeping muscle mass intact.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Calorie-torching sessions</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> High intensity metabolic conditioning</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Weight Loss')" class="w-full py-3 rounded-xl border border-brand-red/50 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 hover:border-brand-red/60 transition-all duration-300 group flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">🏋️</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Strength Training</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Push your physical limits and become stronger every single day using specialized barbells, power cages, and heavy dumbbell sets.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Power & force development</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Core stability & lifting form</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Strength Training')" class="w-full py-3 rounded-xl border border-brand-red/50 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 hover:border-brand-red/60 transition-all duration-300 group flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">❤️</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Cardio Fitness</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Improve stamina, endurance, and overall heart health with modern cardio machinery and heart-rate elevating workouts.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Endurance elevation</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Active heart health management</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Cardio Fitness')" class="w-full py-3 rounded-xl border border-brand-red/50 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 5 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 hover:border-brand-red/60 transition-all duration-300 group flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">⚡</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Functional Training</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Build real-world strength, agility, mobility, and athletic performance that elevates your daily stamina and physical resilience.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Agility & mobility work</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Athletic body conditioning</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Functional Training')" class="w-full py-3 rounded-xl border border-brand-red/50 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Program 6 -->
+                <div class="glass-panel rounded-2xl overflow-hidden border border-brand-red/40 shadow-xl shadow-brand-red/10 hover:border-brand-red transition-all duration-300 group flex flex-col justify-between relative">
+                    <div class="absolute top-4 right-4 bg-brand-red text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">POPULAR</div>
+                    <div class="p-8">
+                        <div class="text-4xl mb-4">🎯</div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-3 group-hover:text-brand-red transition-colors">Personal Training</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Get focused one-on-one guidance, customized workout regimes, and direct supervision tailored specifically to your body goals.
+                        </p>
+                        <ul class="space-y-2 text-xs text-gray-400 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Custom workout roadmap</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Direct posture correction</li>
+                        </ul>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <button onclick="openModal('Personal Training')" class="w-full py-3 rounded-xl bg-brand-red hover:bg-brand-darkred text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                            ENQUIRE NOW
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <section id="facilities" class="py-24 bg-brand-dark relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold font-display font-bold text-sm uppercase tracking-widest block mb-2">THE RAJPUT ADVANTAGE</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    WHY <span class="text-brand-red">RAJPUT FITNESS?</span>
+                </h2>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Feature 1 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Professional Training Environment</h4>
+                        <p class="text-sm text-gray-400">Structured floor space designed for focused workouts without unnecessary distractions.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Quality Gym Equipment</h4>
+                        <p class="text-sm text-gray-400">Maintained and heavy-duty strength and cardio gear engineered for smooth mechanics.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Friendly & Motivating Atmosphere</h4>
+                        <p class="text-sm text-gray-400">Positive gym vibe that pushes you to give 100% every single time you step in.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Suitable for Beginners</h4>
+                        <p class="text-sm text-gray-400">Zero intimidation. Step-by-step guidance on how to safely operate machines and build confidence.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Strength & Cardio Mix</h4>
+                        <p class="text-sm text-gray-400">Balanced training zones so you can transition seamlessly between weights and cardio.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="glass-panel p-8 rounded-2xl border border-white/10 flex items-start gap-5 hover:border-brand-gold/50 transition-all">
+                    <div class="w-14 h-14 shrink-0 rounded-2xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red text-2xl">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-xl text-white mb-2">Convenient Location</h4>
+                        <p class="text-sm text-gray-400">Easily accessible in Chhotu Ram Nagar, Bahadurgarh with convenient local parking.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRANSFORMATION / MOTIVATION BANNER SECTION -->
+    <section class="py-20 relative bg-black overflow-hidden border-y border-white/10">
+        <!-- Overlay Background Image -->
+        <div class="absolute inset-0 z-0 opacity-25">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1920&auto=format&fit=crop" 
+                 alt="Motivation background" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://placehold.co/1920x600/141418/FFFFFF?text=Rajput+Fitness'">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-brand-red/20 to-black z-0"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-brand-red/20 border border-brand-red/40 text-brand-red text-xs font-bold uppercase tracking-widest mb-6">
+                DAILY MINDSET
+            </span>
+            <h2 class="font-display font-black text-3xl sm:text-5xl lg:text-6xl text-white uppercase tracking-tight leading-tight mb-6">
+                YOUR ONLY COMPETITION IS <br/>
+                <span class="text-brand-red">WHO YOU WERE YESTERDAY.</span>
+            </h2>
+            <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
+                Every workout brings you one step closer to your goal. Start today and transform your tomorrow with RAJPUT FITNESS.
+            </p>
+            <button onclick="openModal('START YOUR JOURNEY')" class="inline-flex items-center gap-3 px-10 py-4 bg-brand-red hover:bg-brand-darkred text-white font-display font-black text-base tracking-widest uppercase rounded-xl shadow-2xl shadow-brand-red/40 transition-transform duration-300 hover:scale-105">
+                START YOUR JOURNEY <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-red font-display font-bold text-sm uppercase tracking-widest block mb-2">INSIDE RAJPUT FITNESS</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    TRAIN. SWEAT. <span class="text-brand-red">REPEAT.</span>
+                </h2>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Responsive Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Gallery Item 1 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200', 'Gym Interior & Heavy Equipment')">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop" 
+                         alt="Gym Interior" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Gym+Interior'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Gym Interior</span>
+                        <h4 class="text-white font-display font-bold text-lg">Spacious Training Floor</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1200', 'Heavy Weight Training')">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop" 
+                         alt="Weight Training" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Weight+Training'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Strength Zone</span>
+                        <h4 class="text-white font-display font-bold text-lg">Heavy Weight Training</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1623874514711-0f321325f318?q=80&w=1200', 'Dumbbells & Rack')">
+                    <img src="https://images.unsplash.com/photo-1623874514711-0f321325f318?q=80&w=800&auto=format&fit=crop" 
+                         alt="Dumbbells" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Dumbbells'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Free Weights</span>
+                        <h4 class="text-white font-display font-bold text-lg">Full Dumbbell Range</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1576678927484-cc909957088c?q=80&w=1200', 'Cardio Section')">
+                    <img src="https://images.unsplash.com/photo-1576678927484-cc909957088c?q=80&w=800&auto=format&fit=crop" 
+                         alt="Cardio Machines" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Cardio+Machines'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Endurance</span>
+                        <h4 class="text-white font-display font-bold text-lg">Cardio Treadmills & Bikes</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200', 'Fitness Workouts')">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop" 
+                         alt="Fitness Workouts" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Fitness+Workouts'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Functional</span>
+                        <h4 class="text-white font-display font-bold text-lg">High Energy Workouts</h4>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="group relative rounded-2xl overflow-hidden glass-panel border border-white/10 h-72 cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=1200', 'Motivational Gym Atmosphere')">
+                    <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=800&auto=format&fit=crop" 
+                         alt="Atmosphere" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/141418/FFFFFF?text=Atmosphere'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-red font-bold text-xs uppercase tracking-wider">Community</span>
+                        <h4 class="text-white font-display font-bold text-lg">Motivational Gym Vibe</h4>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MEMBERSHIP SECTION -->
+    <section id="membership" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold font-display font-bold text-sm uppercase tracking-widest block mb-2">MEMBERSHIP PLANS</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    CHOOSE YOUR <span class="text-brand-red">FITNESS JOURNEY</span>
+                </h2>
+                <p class="text-gray-400 mt-3 text-base">Select a plan that fits your schedule and fitness goals.</p>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Membership Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Plan 1: Monthly -->
+                <div class="glass-panel rounded-3xl p-8 border border-white/10 hover:border-brand-red/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-2">Flexible Start</div>
+                        <h3 class="font-display font-black text-3xl text-white mb-2">Monthly Membership</h3>
+                        <p class="text-gray-400 text-sm mb-6">Perfect for getting started and experiencing the Rajput Fitness atmosphere.</p>
+
+                        <div class="py-4 border-y border-white/10 mb-6">
+                            <span class="text-lg font-bold text-brand-red">Contact us for pricing</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Full Gym Floor Access</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Cardio & Weight Section</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Basic Floor Guidance</li>
+                            <li class="flex items-center gap-3 text-gray-500"><i class="fa-solid fa-circle-xmark"></i> Locker & Shower Facilities</li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openModal('Monthly Membership')" class="w-full py-3.5 bg-white/10 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase rounded-xl transition-all duration-300">
+                        ENQUIRE NOW
+                    </button>
+                </div>
+
+                <!-- Plan 2: Quarterly (Highlighted) -->
+                <div class="glass-panel rounded-3xl p-8 border-2 border-brand-red shadow-2xl shadow-brand-red/20 relative flex flex-col justify-between transform md:-translate-y-2">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-red text-white text-xs font-black uppercase tracking-widest px-4 py-1.5 rounded-full shadow-lg">
+                        MOST POPULAR
+                    </div>
+
+                    <div>
+                        <div class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-2 mt-2">Consistency Builder</div>
+                        <h3 class="font-display font-black text-3xl text-white mb-2">Quarterly Membership</h3>
+                        <p class="text-gray-400 text-sm mb-6">Stay consistent and build a sustainable, long-term fitness routine.</p>
+
+                        <div class="py-4 border-y border-white/10 mb-6">
+                            <span class="text-lg font-bold text-brand-red">Contact us for pricing</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Full Gym Floor Access</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Full Cardio & Free Weights</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Customized Routine Chart</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Regular Progress Tracking</li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openModal('Quarterly Membership')" class="w-full py-3.5 bg-brand-red hover:bg-brand-darkred text-white font-display font-bold text-sm tracking-wider uppercase rounded-xl transition-all duration-300 shadow-lg shadow-brand-red/30">
+                        ENQUIRE NOW
+                    </button>
+                </div>
+
+                <!-- Plan 3: Long-Term -->
+                <div class="glass-panel rounded-3xl p-8 border border-white/10 hover:border-brand-red/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-2">Best Value</div>
+                        <h3 class="font-display font-black text-3xl text-white mb-2">Long-Term Membership</h3>
+                        <p class="text-gray-400 text-sm mb-6">Best value for dedicated athletes with serious fitness goals.</p>
+
+                        <div class="py-4 border-y border-white/10 mb-6">
+                            <span class="text-lg font-bold text-brand-red">Contact us for pricing</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Unlimited All-Zone Access</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Priority Trainer Consultation</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Customized Diet & Routine Guidance</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-red"></i> Premium Support & perks</li>
+                        </ul>
+                    </div>
+
+                    <button onclick="openModal('Long-Term Membership')" class="w-full py-3.5 bg-white/10 hover:bg-brand-red text-white font-display font-bold text-sm tracking-wider uppercase rounded-xl transition-all duration-300">
+                        ENQUIRE NOW
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-brand-dark relative border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-red font-display font-bold text-sm uppercase tracking-widest block mb-2">GET IN TOUCH</span>
+                <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase tracking-tight">
+                    READY TO <span class="text-brand-red">START?</span>
+                </h2>
+                <p class="text-gray-400 mt-2">Visit us today or reach out via call or WhatsApp.</p>
+                <div class="w-20 h-1 bg-brand-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Details & Quick Actions -->
+                <div class="lg:col-span-5 space-y-8">
+                    
+                    <div class="glass-panel p-8 rounded-3xl border border-white/10 space-y-6">
+                        <h3 class="font-display font-black text-2xl text-white">RAJPUT FITNESS</h3>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-gray-400 uppercase">Address</h5>
+                                <p class="text-white text-sm font-medium mt-0.5">Chhotu Ram Nagar, Bahadurgarh, Haryana 124507</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-gray-400 uppercase">Phone</h5>
+                                <a href="tel:+919992956440" class="text-white text-sm font-medium mt-0.5 hover:text-brand-red transition-colors block">+91 99929 56440</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-brand-red/10 border border-brand-red/30 flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-gray-400 uppercase">Gym Hours</h5>
+                                <p class="text-white text-sm font-medium mt-0.5">Morning & Evening Shifts Available</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <a href="tel:+919992956440" class="py-3.5 px-4 bg-brand-red hover:bg-brand-darkred text-white text-xs font-display font-bold uppercase rounded-xl flex items-center justify-center gap-2 shadow-lg transition-transform hover:scale-105">
+                            <i class="fa-solid fa-phone"></i> CALL NOW
+                        </a>
+
+                        <a href="https://wa.me/919992956440?text=Hi%20Rajput%20Fitness%2C%20I%20want%20to%20enquire%20about%20gym%20membership" target="_blank" class="py-3.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-display font-bold uppercase rounded-xl flex items-center justify-center gap-2 shadow-lg transition-transform hover:scale-105">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> WHATSAPP
+                        </a>
+
+                        <a href="https://maps.google.com/?cid=11877788327624973048" target="_blank" class="py-3.5 px-4 glass-panel hover:bg-white/10 text-white text-xs font-display font-bold uppercase rounded-xl border border-white/20 flex items-center justify-center gap-2 transition-transform hover:scale-105">
+                            <i class="fa-solid fa-map-pin text-brand-red"></i> MAPS
+                        </a>
+                    </div>
+
+                    <!-- Embedded Google Map -->
+                    <div class="rounded-3xl overflow-hidden border border-white/10 h-64 glass-panel relative">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.222384918731!2d76.920800!3d28.683000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d09c0123a5173%3A0xa4d6618d813ea8ba!2sRAJPUT%20FITNESS!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; filter: grayscale(80%) invert(90%) contrast(120%);" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                </div>
+
+                <!-- Right Contact Form -->
+                <div class="lg:col-span-7">
+                    <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-white/10 shadow-2xl">
+                        <h3 class="font-display font-bold text-2xl text-white mb-2">Send an Enquiry</h3>
+                        <p class="text-xs text-gray-400 mb-6">Fill out the form below and our team will get back to you shortly.</p>
+
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-5">
+                            <div>
+                                <label for="fullName" class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Full Name *</label>
+                                <input type="text" id="fullName" required placeholder="e.g. Rahul Sharma" class="w-full px-4 py-3.5 bg-brand-card/80 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-brand-red transition-colors text-sm">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="phoneNumber" class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Phone Number *</label>
+                                    <input type="tel" id="phoneNumber" required pattern="[0-9]{10}" title="Please enter 10 digit mobile number" placeholder="e.g. 9876543210" class="w-full px-4 py-3.5 bg-brand-card/80 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-brand-red transition-colors text-sm">
+                                </div>
+
+                                <div>
+                                    <label for="fitnessGoal" class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Fitness Goal</label>
+                                    <select id="fitnessGoal" class="w-full px-4 py-3.5 bg-brand-card/80 border border-white/10 rounded-xl text-white focus:outline-none focus:border-brand-red transition-colors text-sm">
+                                        <option value="Muscle Building" class="bg-brand-card text-white">Muscle Building</option>
+                                        <option value="Weight Loss" class="bg-brand-card text-white">Weight Loss</option>
+                                        <option value="Strength Training" class="bg-brand-card text-white">Strength Training</option>
+                                        <option value="Cardio Fitness" class="bg-brand-card text-white">Cardio Fitness</option>
+                                        <option value="Personal Training" class="bg-brand-card text-white">Personal Training</option>
+                                        <option value="General Fitness" class="bg-brand-card text-white">General Fitness</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2">Message</label>
+                                <textarea id="message" rows="4" placeholder="Tell us about your fitness targets or any questions..." class="w-full px-4 py-3.5 bg-brand-card/80 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-brand-red transition-colors text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 bg-brand-red hover:bg-brand-darkred text-white font-display font-black text-sm tracking-widest uppercase rounded-xl shadow-xl shadow-brand-red/30 transition-all duration-300">
+                                SEND ENQUIRY
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Col 1: Brand Info -->
+                <div class="md:col-span-5 space-y-4">
+                    <a href="#home" class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-brand-red flex items-center justify-center text-white font-display font-black text-xl">
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <span class="font-display font-black text-xl tracking-wider text-white">RAJPUT <span class="text-brand-red">FITNESS</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm max-w-sm">
+                        Build Strength. Build Confidence. Build Your Best Self. Premier fitness equipment and environment in Bahadurgarh.
+                    </p>
+                    <!-- Social Links -->
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="w-9 h-9 rounded-full glass-panel flex items-center justify-center text-gray-400 hover:text-brand-red hover:border-brand-red transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" class="w-9 h-9 rounded-full glass-panel flex items-center justify-center text-gray-400 hover:text-brand-red hover:border-brand-red transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="https://wa.me/919992956440" target="_blank" rel="noopener" class="w-9 h-9 rounded-full glass-panel flex items-center justify-center text-gray-400 hover:text-brand-red hover:border-brand-red transition-colors">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="md:col-span-3">
+                    <h5 class="font-display font-bold text-white uppercase text-sm mb-4 tracking-wider">Quick Links</h5>
+                    <ul class="space-y-2.5 text-xs text-gray-400 font-medium">
+                        <li><a href="#home" class="hover:text-brand-red transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-brand-red transition-colors">About Us</a></li>
+                        <li><a href="#training" class="hover:text-brand-red transition-colors">Training Programs</a></li>
+                        <li><a href="#gallery" class="hover:text-brand-red transition-colors">Gym Gallery</a></li>
+                        <li><a href="#membership" class="hover:text-brand-red transition-colors">Membership Plans</a></li>
+                        <li><a href="#contact" class="hover:text-brand-red transition-colors">Contact & Location</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Location Info -->
+                <div class="md:col-span-4">
+                    <h5 class="font-display font-bold text-white uppercase text-sm mb-4 tracking-wider">Gym Location</h5>
+                    <p class="text-xs text-gray-400 leading-relaxed mb-3">
+                        Chhotu Ram Nagar, Bahadurgarh, Haryana 124507, India
+                    </p>
+                    <p class="text-xs text-gray-300 font-bold mb-4">
+                        Phone: <a href="tel:+919992956440" class="hover:text-brand-red transition-colors">+91 99929 56440</a>
+                    </p>
+                    <a href="https://maps.google.com/?cid=11877788327624973048" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-brand-red hover:underline">
+                        <i class="fa-solid fa-location-arrow"></i> Open Directions in Google Maps
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 text-center text-xs text-gray-500">
+                © 2026 RAJPUT FITNESS. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ENQUIRY / JOIN MODAL -->
+    <div id="enquiryModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+        <div class="glass-panel w-full max-w-lg rounded-3xl border border-white/10 p-8 relative shadow-2xl scale-95 transition-transform duration-300" id="modalBox">
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h3 class="font-display font-black text-2xl text-white mb-1" id="modalTitle">JOIN RAJPUT FITNESS</h3>
+            <p class="text-xs text-gray-400 mb-6" id="modalSub">Fill in details below to reserve your spot or claim offer.</p>
+
+            <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+                <input type="hidden" id="modalTarget" value="General">
+                
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1">Your Name *</label>
+                    <input type="text" required id="modalName" placeholder="Full Name" class="w-full px-4 py-3 bg-brand-card border border-white/10 rounded-xl text-white text-sm focus:outline-none focus:border-brand-red">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1">Phone Number *</label>
+                    <input type="tel" required pattern="[0-9]{10}" id="modalPhone" placeholder="10-digit Mobile Number" class="w-full px-4 py-3 bg-brand-card border border-white/10 rounded-xl text-white text-sm focus:outline-none focus:border-brand-red">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1">Preferred Time slot</label>
+                    <select id="modalTime" class="w-full px-4 py-3 bg-brand-card border border-white/10 rounded-xl text-white text-sm focus:outline-none focus:border-brand-red">
+                        <option value="Morning">Morning Batch (6:00 AM - 10:00 AM)</option>
+                        <option value="Evening">Evening Batch (4:00 PM - 9:30 PM)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 bg-brand-red hover:bg-brand-darkred text-white font-display font-bold text-sm uppercase rounded-xl transition-all shadow-lg shadow-brand-red/30">
+                    SUBMIT ENQUIRY
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL FOR GALLERY -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 hidden opacity-0 transition-opacity duration-300" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-3xl z-10 hover:text-brand-red">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="max-w-4xl max-h-[85vh] relative" onclick="event.stopPropagation()">
+            <img id="lightboxImg" src="" alt="Enlarged gallery photo" class="max-w-full max-h-[75vh] rounded-2xl object-contain border border-white/20">
+            <p id="lightboxCaption" class="text-center text-white font-display font-bold mt-4 text-base"></p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-brand-card text-white px-6 py-4 rounded-xl border border-brand-red shadow-2xl flex items-center gap-3 hidden transform translate-y-10 transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-brand-red text-xl"></i>
+        <div>
+            <h5 class="font-bold text-sm text-white" id="toastTitle">Enquiry Sent!</h5>
+            <p class="text-xs text-gray-300" id="toastMsg">We will contact you shortly.</p>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Mobile Menu Controls
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            menuIcon.classList.remove('fa-xmark');
+            menuIcon.classList.add('fa-bars');
+        }
+
+        // Modal Functionality
+        const enquiryModal = document.getElementById('enquiryModal');
+        const modalBox = document.getElementById('modalBox');
+
+        function openModal(topic) {
+            document.getElementById('modalTitle').innerText = topic === 'JOIN NOW' ? 'JOIN RAJPUT FITNESS' : 'ENQUIRE: ' + topic;
+            document.getElementById('modalTarget').value = topic;
+            enquiryModal.classList.remove('hidden');
+            setTimeout(() => {
+                enquiryModal.classList.remove('opacity-0');
+                modalBox.classList.remove('scale-95');
+                modalBox.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            enquiryModal.classList.add('opacity-0');
+            modalBox.classList.remove('scale-100');
+            modalBox.classList.add('scale-95');
+            setTimeout(() => {
+                enquiryModal.classList.add('hidden');
+            }, 300);
+        }
+
+        function handleModalSubmit(e) {
+            e.preventDefault();
+            const topic = document.getElementById('modalTarget').value;
+            const name = document.getElementById('modalName').value;
+            const phone = document.getElementById('modalPhone').value;
+
+            closeModal();
+            showToast('Success!', `Thank you ${name}, your enquiry for ${topic} has been logged.`);
+
+            // Redirect to WhatsApp with prefilled message
+            setTimeout(() => {
+                const text = `Hello Rajput Fitness, I am ${name} (${phone}). I am interested in ${topic}. Please share details.`;
+                window.open(`https://wa.me/919992956440?text=${encodeURIComponent(text)}`, '_blank');
+            }, 800);
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('fullName').value;
+            const phone = document.getElementById('phoneNumber').value;
+            const goal = document.getElementById('fitnessGoal').value;
+
+            showToast('Form Submitted!', `Thank you ${name}, we will call you on ${phone}.`);
+            document.getElementById('contactForm').reset();
+        }
+
+        // Lightbox Functionality
+        const lightboxModal = document.getElementById('lightboxModal');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+
+        function openLightbox(src, caption) {
+            lightboxImg.src = src;
+            lightboxCaption.innerText = caption;
+            lightboxModal.classList.remove('hidden');
+            setTimeout(() => {
+                lightboxModal.classList.remove('opacity-0');
+            }, 10);
+        }
+
+        function closeLightbox() {
+            lightboxModal.classList.add('opacity-0');
+            setTimeout(() => {
+                lightboxModal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Toast Helper
+        function showToast(title, msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastTitle').innerText = title;
+            document.getElementById('toastMsg').innerText = msg;
+
+            toast.classList.remove('hidden', 'translate-y-10');
+            setTimeout(() => {
+                toast.classList.add('translate-y-10');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 300);
+            }, 4000);
+        }
+
+        // Sticky Header scroll styling
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-xl', 'bg-black/90');
+            } else {
+                nav.classList.remove('shadow-xl', 'bg-black/90');
+            }
+        });
+    </script>
+</body>
+</html>
